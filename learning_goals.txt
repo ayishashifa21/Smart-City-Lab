@@ -1,0 +1,5 @@
+Strengthen the foundation of backend development.
+
+Be tharough with git / github, know all the git commands why it is used for.
+
+Work on small projects first for the better experience.
